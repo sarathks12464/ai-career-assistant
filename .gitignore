@@ -1,0 +1,19 @@
+# Environment & secrets
+.env
+venv/
+.venv/
+
+# Vector DB (regenerated at runtime, don't commit)
+chroma_db/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor junk
+.DS_Store
+.vscode/
