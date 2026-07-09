@@ -112,7 +112,7 @@ AI\_Career\_Assistant/
 
 
 
-\- The trained model's engineered features correlate weakly with the dataset's match labels (R² ≈ 0.20) — even strong, skill-complete matches typically score in the 60-75% range after calibration. This is a property of the training dataset's labels, not a bug in the feature engineering. The RAG chat layer is used to give users honest, qualitative context around the numeric score.
+\- The trained model's engineered features correlate weakly with the dataset's match labels - even strong, skill-complete matches typically score in the 60-75% range after calibration. This is a property of the training dataset's labels, not a bug in the feature engineering. The RAG chat layer is used to give users honest, qualitative context around the numeric score.
 
 \- Section-header detection relies on a fixed list of known header variants — resumes with unusual headers may return empty sections.
 
